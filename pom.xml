@@ -38,8 +38,8 @@
     </licenses>
 
     <ciManagement>
-        <system>Jenkins</system>
-        <url>https://ci.hibernate.org/job/hibernate-github-bot-playground/</url>
+        <system>GitHub Actions</system>
+        <url>https://github.com/hibernate/hibernate-github-bot-playground/actions</url>
     </ciManagement>
 
     <dependencies>
